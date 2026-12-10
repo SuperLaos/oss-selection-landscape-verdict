@@ -2,7 +2,7 @@
 
 A WorkBuddy Skill for full-lifecycle due diligence and selection verdicts on GitHub open-source projects. It turns "can we use this project, and how does it rank among candidates" into a reproducible, traceable Markdown due diligence report.
 
-**Version**: 1.1.0
+**Version**: 1.3.0
 **Languages**: [中文](README.md) · [English](README_en.md) · [Français](README_fr.md) · [Русский](README_ru.md) · [日本語](README_ja.md) · [한국어](README_ko.md)
 
 ---
@@ -117,7 +117,7 @@ The script emits only facts with source URLs; missing fields are `null` with a l
 
 ## Report output
 
-Markdown, numbered headings, tables for metrics and comparisons (dimension / evidence / judgment / certainty). Each mode ends with a 3–5 line "if you remember one thing" summary; the full report ends with a "verification limitations" section.
+Markdown, numbered headings, tables for metrics and comparisons (dimension / evidence / judgment / certainty). Each mode ends with a 3–5 line "if you remember one thing" summary; the full report ends with a "verification limitations" section. Mode A includes a six-dimension 0–5 scoring table: every score is evidence-anchored and dimensions without evidence are left blank; scenario weights with a ±20% sensitivity check are included, and the weighted total is a reference line only — never the verdict.
 
 ## Maintenance
 

@@ -2,7 +2,7 @@
 
 Une compétence WorkBuddy (Skill) pour la diligence raisonnable complète et le verdict de sélection des projets open source sur GitHub. Elle transforme « peut-on utiliser ce projet, et où se situe-t-il parmi les candidats » en un rapport de diligence raisonnable Markdown reproductible et traçable.
 
-**Version** : 1.1.0
+**Version** : 1.3.0
 **Langues** : [中文](README.md) · [English](README_en.md) · [Français](README_fr.md) · [Русский](README_ru.md) · [日本語](README_ja.md) · [한국어](README_ko.md)
 
 ---
@@ -117,7 +117,7 @@ Le script n'émet que des faits accompagnés d'URL sources ; les champs manquant
 
 ## Sortie du rapport
 
-Markdown, titres numérotés, tableaux pour les métriques et comparaisons (dimension / preuve / jugement / certitude). Chaque mode se termine par un résumé de 3 à 5 lignes « si vous ne retenez qu'une chose » ; le rapport complet se termine par une section « limites de vérification ».
+Markdown, titres numérotés, tableaux pour les métriques et comparaisons (dimension / preuve / jugement / certitude). Chaque mode se termine par un résumé de 3 à 5 lignes « si vous ne retenez qu'une chose » ; le rapport complet se termine par une section « limites de vérification ». Le mode A inclut un tableau de notation 0–5 sur six dimensions : chaque note est ancrée sur des preuves et les dimensions sans preuve restent vides ; les pondérations de scénario avec test de sensibilité ±20 % sont incluses, et le total pondéré n'est qu'une ligne de référence, jamais le verdict.
 
 ## Maintenance
 
