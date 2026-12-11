@@ -2,7 +2,8 @@
 
 GitHub 오픈소스 프로젝트에 대한 전체 수명 주기 실사와 선정 판정을 수행하는 WorkBuddy 스킬(Skill)입니다. "이 프로젝트를 쓸 수 있는가, 후보 중에서 어떤 위치에 있는가"를 재현 가능하고 추적 가능한 Markdown 실사 보고서로 바꿔 줍니다.
 
-**버전**: 1.3.0
+![License: MIT](https://img.shields.io/badge/License-MIT-8CC63F?style=flat-square&labelColor=555F6D) ![Version 1.3.1](https://img.shields.io/badge/Version-1.3.1-9B59B6?style=flat-square&labelColor=555F6D) ![Modes A | B | C](https://img.shields.io/badge/Modes-A%20%7C%20B%20%7C%20C-E74C3C?style=flat-square&labelColor=555F6D) ![Platform WorkBuddy](https://img.shields.io/badge/Platform-WorkBuddy-3498DB?style=flat-square&labelColor=555F6D) ![Platform Claude Code](https://img.shields.io/badge/Platform-Claude%20Code-BDC3C7?style=flat-square&labelColor=555F6D) ![Platform Codex · Copilot · Cursor](https://img.shields.io/badge/Platform-Codex%20%C2%B7%20Copilot%20%C2%B7%20Cursor-4B0082?style=flat-square&labelColor=555F6D)
+
 **언어**: [中文](README.md) · [English](README_en.md) · [Français](README_fr.md) · [Русский](README_ru.md) · [日本語](README_ja.md) · [한국어](README_ko.md)
 
 ---
