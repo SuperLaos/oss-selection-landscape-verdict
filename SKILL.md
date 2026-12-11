@@ -1,11 +1,13 @@
 ---
 name: oss-selection-landscape-verdict
-version: 1.3.0
+version: 1.3.1
 display_name: 开源选型全景裁决
 display_name_en: OSS Selection Landscape Verdict
 description: 面向 GitHub 开源项目的全景尽调与选型裁决。当用户要求调研、评估、选型、对比某个开源项目，判断某个开源库能否用于生产、做竞品测绘、快速摸底仓库，或要求输出 Markdown 调研报告时，必须使用本技能。基于仓库可观察证据执行模式 A 选型尽调、模式 B 深度技术审计、模式 C 快速摸底，输出带证据路径、确定性标注、可比性声明与核查局限说明的 Markdown 报告，并给出 ADOPT / BORROW / BUILD 裁决。禁止凭记忆编造项目名、指标或对比结论。
 description_zh: 面向 GitHub 开源项目的全景尽调与选型裁决。当用户要求调研、评估、选型、对比某个开源项目，判断某个开源库能否用于生产、做竞品测绘、快速摸底仓库，或要求输出 Markdown 调研报告时，必须使用本技能。基于仓库可观察证据执行模式 A 选型尽调、模式 B 深度技术审计、模式 C 快速摸底，输出带证据路径、确定性标注、可比性声明与核查局限说明的 Markdown 报告，并给出 ADOPT / BORROW / BUILD 裁决。禁止凭记忆编造项目名、指标或对比结论。
 description_en: Full-lifecycle due diligence and selection verdict for GitHub open-source projects. Use when the user asks to research, evaluate, select, compare an open-source project, judge production readiness, map competitors, or request a Markdown research report. The skill runs Mode A selection diligence, Mode B deep technical audit, and Mode C quick scan on observable repository evidence, and delivers a Markdown report with evidence paths, certainty labels, comparability statements, and verification limitations, ending with an ADOPT / BORROW / BUILD verdict. Never fabricate project names, metrics, or comparison conclusions from memory.
+tags: [github, open-source, due-diligence, oss-selection, code-audit, supply-chain, risk-assessment, competitive-analysis, repo-analysis, markdown-report, ai-skill]
+tags_zh: [开源尽调, 选型裁决, 代码审计, 供应链安全, 风险评估, 竞品分析, 开源评分, 调研报告]
 agent_created: true
 ---
 
